@@ -1,7 +1,7 @@
 import socket
 
 # تعریف پورت و هاست اجرا
-HOST = "0.0.0.0" # localhost
+HOST = "127.0.0.1" # localhost
 PORT = int(input("ENTER PORT NUMBER: "))
 
 # پیکربندی و اجرای سرور
